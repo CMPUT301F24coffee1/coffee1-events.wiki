@@ -1,7 +1,7 @@
 todo:
 
 add team members
-
+Thomas Porter
 
 add links to user stories, crc cards, ui & storyboard, backlog
 
