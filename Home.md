@@ -6,7 +6,7 @@
 | Gregory Kubiski-Moshansky | gkub            | kubiskim       |
 | Yujin-Julian Litz Park    | yjulianlp       | litzpark       |
 | Maro Erivona              | maro-erivona    | oerivona       |
-| place holder              | place holder    | place holder   |
+| ravyn Hardcastle          | ravynhardastle  | goldspin       |
 
 
 ## Useful Links (Project Part 2)
