@@ -4,7 +4,7 @@
 | Thomas Porter             | TommyPorter16   | tporter        |
 | Paul Kulikov              | jake158         | pkulikov       |
 | Gregory Kubiski-Moshansky | gkub            | kubiskim       |
-| place holder              | place holder    | place holder   |
+| Yujin-Julian Litz Park    | yjulianlp       | litzpark       |
 | place holder              | place holder    | place holder   |
 | place holder              | place holder    | place holder   |
 
