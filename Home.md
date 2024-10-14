@@ -1,7 +1,9 @@
 ## Team Members
-Thomas Porter
+| Name                  | GitHub          | CCID           |
+| --------------------- | --------------- | -------------- |
+| Thomas Porter         | TommyPorter16   | tporter        |
+| Paul Kulikov          | jake158         | pkulikov       |
 
-Paul Kulikov, jake158, pkulikov
 
 ## Useful Links (Project Part 2)
 
