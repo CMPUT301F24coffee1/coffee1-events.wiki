@@ -5,7 +5,7 @@
 | Paul Kulikov              | jake158         | pkulikov       |
 | Gregory Kubiski-Moshansky | gkub            | kubiskim       |
 | Yujin-Julian Litz Park    | yjulianlp       | litzpark       |
-| place holder              | place holder    | place holder   |
+| Maro Erivona              | maro-erivona    | oerivona       |
 | place holder              | place holder    | place holder   |
 
 
