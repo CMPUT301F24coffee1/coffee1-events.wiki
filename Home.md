@@ -1,12 +1,12 @@
 ## Team Members
-| Name                  | GitHub          | CCID           |
-| --------------------- | --------------- | -------------- |
-| Thomas Porter         | TommyPorter16   | tporter        |
-| Paul Kulikov          | jake158         | pkulikov       |
-| place holder          | place holder    | place holder   |
-| place holder          | place holder    | place holder   |
-| place holder          | place holder    | place holder   |
-| place holder          | place holder    | place holder   |
+| Name                      | GitHub          | CCID           |
+| ------------------------- | --------------- | -------------- |
+| Thomas Porter             | TommyPorter16   | tporter        |
+| Paul Kulikov              | jake158         | pkulikov       |
+| Gregory Kubiski-Moshansky | gkub            | kubiskim       |
+| place holder              | place holder    | place holder   |
+| place holder              | place holder    | place holder   |
+| place holder              | place holder    | place holder   |
 
 
 ## Useful Links (Project Part 2)
