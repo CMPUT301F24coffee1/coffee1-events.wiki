@@ -156,13 +156,15 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Creates an entry in the database for a user | |
-| Used when joining the app for the first time | |
+| Creates an entry in the database for a user | UserController |
+| Used when joining the app for the first time | Entrant |
+|| Organizer |
+|| Admin |
 
 ## WaitlistService
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Adds a user to the waitlist of an event | |
+| Adds a user to the waitlist of an event | EventEntrantsList |
 
 
