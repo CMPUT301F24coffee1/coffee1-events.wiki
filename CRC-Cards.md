@@ -158,4 +158,10 @@
 | Creates an entry in the database for a user | |
 | Used when joining the app for the first time | |
 
+## WaitlistService
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Adds a user to the waitlist of an event | |
+
 
