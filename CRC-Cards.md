@@ -82,7 +82,7 @@
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Displays a list of event entrants | EventEntrantsList |
-| Has toggleable filters to view entrants that match specific criteria (waitlisted, selected, canceled)| EmbeddedMapView |
+| Has toggleable filters to view entrants that match specific criteria (waitlisted, selected, enrolled, canceled)| EmbeddedMapView |
 || Entrant |
 || Event |
 
