@@ -33,7 +33,7 @@
 | -----------------| --------------|
 | Represents an event| |
 
-## RegisteredEntrantsList
+## EventEntrantsList
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
@@ -70,7 +70,7 @@
 | Used to sign up for the app | |
 | Allows the user to input a name, email, and an optional phone number| |
 
-## RegisteredEntrantsView
+## EventEntrantsView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
