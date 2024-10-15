@@ -190,4 +190,10 @@
 | -----------------| --------------|
 | Adds a user to the waitlist of an event | EventEntrantsList |
 
+## NotificationService
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Sends a notification to a user | Entrant |
+
 
