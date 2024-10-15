@@ -37,7 +37,7 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Holds information about user and event registration relationships| |
+| Holds information about entrant and event registration relationships| |
 
 ## QRCode
 
