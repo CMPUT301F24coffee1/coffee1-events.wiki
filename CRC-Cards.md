@@ -149,7 +149,8 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Creates a QR code for an event | |
+| Creates a QR code for an event | QRCode |
+|| EventController |
 
 ## CreateUserService
 
