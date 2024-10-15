@@ -72,7 +72,7 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Used to sign up for the app | Entrant|
+| Used to join the app as a new user | Entrant |
 | Allows the user to input a name, email, and an optional phone number| Organizer |
 || Admin |
 || UserController |
