@@ -181,7 +181,6 @@
 | -----------------| --------------|
 | Creates an entry in the database for a user | Entrant |
 | Used when joining the app for the first time | Organizer |
-|| Admin |
 || UserController |
 
 ## WaitlistService
