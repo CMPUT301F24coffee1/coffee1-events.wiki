@@ -121,7 +121,7 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Displays a map showing the geolocation of the users | EventEntrantList |
+| Displays a map showing the geolocation of the users | EventEntrantsList |
 | Allows users to click on the map to enter the expanded map view | Event |
 || Entrant |
 
@@ -129,7 +129,7 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Displays a map showing the geolocation of the users | EventEntrantList |
+| Displays a map showing the geolocation of the users | EventEntrantsList |
 || Event |
 || Entrant |
 
