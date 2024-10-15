@@ -127,4 +127,35 @@
 | -----------------| --------------|
 | Allows an administrator to browse the event poster images | |
 
+## UserController
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Acts as a middleman between a User and a view that uses or displays user data | |
+
+## EventController
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Acts as a middleman between an Event and a view that uses or displays event data | |
+
+## LotteryService
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Performs the lottery-based selection process of waitlisted entrants of an event | |
+
+## QRCodeService
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Creates a QR code for an event | |
+
+## CreateUserService
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Creates an entry in the database for a user | |
+| Used when joining the app for the first time | |
+
 
