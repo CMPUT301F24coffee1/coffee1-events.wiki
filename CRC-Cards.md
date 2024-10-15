@@ -63,7 +63,7 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Used to edit user profile information | Entrant |
+| Used to edit user information | Entrant |
 || Organizer |
 || Admin |
 || UserController |
