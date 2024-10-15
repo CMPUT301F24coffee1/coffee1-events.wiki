@@ -1,6 +1,6 @@
 # CRC Cards
 
-## Entrant
+## User
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
