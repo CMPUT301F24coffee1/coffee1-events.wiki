@@ -11,21 +11,21 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Represents an app user that registers for events| |
+| Is a user that registers for events| |
 
 
 ## Organizer
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Represents an app user that creates/organizes events| |
+| Is a user that creates/organizes events| |
 | Has organizer information| |
 
 ## Admin
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Represents an administrator of the app| |
+| Is an administrative user of the app| |
 
 ## Event
 
