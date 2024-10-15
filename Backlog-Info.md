@@ -9,6 +9,4 @@ This label describes the estimated time that the given issue will take to comple
 This is in the description of the issue and describes any criteria that needs to be met for the issue to be considered complete. 
 ### Unknowns with issue
 This is in the description of the issue and describes any unknowns about the issue that need to be clarified with the Manager or Customer before it can be started.
-### Current Iteration
-Since we are not meant to use sprints for this class, we have made Iteration 1 last throughout the semester, so the backlog will not change throughout the course.
 
