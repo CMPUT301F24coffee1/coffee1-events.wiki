@@ -49,39 +49,49 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Used to display information about a user| |
+| Used to display information about a user| UserController |
 
 ## ScanQRCodeView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Used to scan a QR Code| |
+| Used to scan a QR Code| UserController |
 
 ## EditProfileView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Used to edit user profile information | |
+| Used to edit user profile information | UserController |
 
 ## CreateUserView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Used to sign up for the app | |
-| Allows the user to input a name, email, and an optional phone number| |
+| Used to sign up for the app | UserController |
+| Allows the user to input a name, email, and an optional phone number| Entrant |
+|| Entrant |
+|| Organizer |
+|| Admin |
 
 ## EventEntrantsView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Displays a list of event entrants | |
-| Has toggleable filters to view entrants that match specific criteria (waitlisted, selected, canceled)| |
+| Displays a list of event entrants | UserController |
+| Has toggleable filters to view entrants that match specific criteria (waitlisted, selected, canceled)| EventEntrantsList |
+|| EmbeddedMapView |
+|| UserController |
 
 ## EventsView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Allows a user to see events (displayed events differ based on the type of user):<br>Entrants can see the events they have scanned, Organizers can see the events they have created, and admins can browse all events| |
+| Allows a user to see events (displayed events differ based on the type of user):<br>Entrants can see the events they have scanned, Organizers can see the events they have created, and admins can browse all events| EventController |
+|| UserController |
+|| Events |
+|| Entrant |
+|| Organizer |
+|| Admin |
 
 ## EventView
 
@@ -94,38 +104,40 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Allows an organizer or administrator to edit the details of an event | |
-
-## EmbeddedMapView
-
-| Responsibilities | Collaborators |
-| -----------------| --------------|
-| Displays a map showing the geolocation of the users | |
-| Allows users to click on the map to enter the expanded map view | |
-
-## ExpandedMapView
-
-| Responsibilities | Collaborators |
-| -----------------| --------------|
-| Displays a map showing the geolocation of the users | |
+| Allows an organizer or administrator to edit the details of an event | EventController |
 
 ## CreateEventView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Allows an organizer to create an event | |
+| Allows an organizer to create an event | EventController |
+|| Organizer |
+
+## EmbeddedMapView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Displays a map showing the geolocation of the users | EventEntrantList |
+| Allows users to click on the map to enter the expanded map view | UserController |
+
+## ExpandedMapView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Displays a map showing the geolocation of the users | EventEntrantList |
+|| UserController |
 
 ## AdminProfilesView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Allows an administrator to browse the profiles of users | |
+| Allows an administrator to browse the profiles of users ||
 
 ## AdminBrowseImagesView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Allows an administrator to browse the event poster images | |
+| Allows an administrator to browse the event poster images ||
 
 ## UserController
 
@@ -137,13 +149,19 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Acts as a middleman between an Event and a view that uses or displays event data | |
+| Acts as a middleman between an Event and a view that uses or displays event data | QRCodeService |
+|| CreateEventView |
+|| EditEventView |
+|| EventView |
+|| EventsView |
+|| ExpandedMapView |
+|| EmbeddedMapView |
 
 ## LotteryService
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Performs the lottery-based selection process of waitlisted entrants of an event | |
+| Performs the lottery-based selection process of waitlisted entrants of an event | EventEntrantsList |
 
 ## QRCodeService
 
