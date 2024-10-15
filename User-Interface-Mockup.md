@@ -12,12 +12,12 @@ Here is the Mockup UI for the app.
 # Events View
 (Shown for Users, Organizers, and Admins)
 
-[![Events View](https://github.com/user-attachments/assets/b3e7a9cb-01a1-4f0f-931c-95bf33431083)](https://github.com/user-attachments/assets/b3e7a9cb-01a1-4f0f-931c-95bf33431083)
+[![Events View](https://github.com/user-attachments/assets/d0cd2307-5ed8-42da-b792-2a0a64037eee)](https://github.com/user-attachments/assets/d0cd2307-5ed8-42da-b792-2a0a64037eee)
 # Profile View
 (Shown for Users, Organizers, and Admins, upon clicking the Profile icon in the top right)
 
-[![Profile View](https://github.com/user-attachments/assets/7b3d17a9-b64b-4dee-a2e3-8e705ea13fec)](https://github.com/user-attachments/assets/7b3d17a9-b64b-4dee-a2e3-8e705ea13fec)
+[![Profile View](https://github.com/user-attachments/assets/01be5b58-9115-4feb-a501-cd4924d83c5a)](https://github.com/user-attachments/assets/01be5b58-9115-4feb-a501-cd4924d83c5a)
 # Admin Profiles View
 (Shown for Admins, lists all profiles)
 
-[![Admin Profiles View](https://github.com/user-attachments/assets/ef2c0bed-d93e-4191-aa3e-0eaca2add88c)](https://github.com/user-attachments/assets/ef2c0bed-d93e-4191-aa3e-0eaca2add88c)
+[![Admin Profiles View](https://github.com/user-attachments/assets/eb0ad1a0-afe4-4f29-844f-468e1d9f437e)](https://github.com/user-attachments/assets/eb0ad1a0-afe4-4f29-844f-468e1d9f437e)
