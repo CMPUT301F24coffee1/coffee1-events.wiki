@@ -109,5 +109,22 @@
 | -----------------| --------------|
 | Displays a map showing the geolocation of the users | |
 
+## CreateEventView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Allows an organizer to create an event | |
+
+## AdminProfilesView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Allows an administrator to browse the profiles of users | |
+
+## AdminBrowseImagesView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Allows an administrator to browse the event poster images | |
 
 
