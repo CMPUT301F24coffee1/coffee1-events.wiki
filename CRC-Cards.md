@@ -49,55 +49,58 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Used to display information about a user| UserController |
+| Used to display information about a user| Entrant |
+|| Organizer |
+|| Admin |
 
 ## ScanQRCodeView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Used to scan a QR Code| UserController |
+| Used to scan the QR Code of an Event | QRCode |
 
 ## EditProfileView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Used to edit user profile information | UserController |
+| Used to edit user profile information | Entrant |
+|| Organizer |
+|| Admin |
+|| UserController |
 
 ## CreateUserView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Used to sign up for the app | UserController |
-| Allows the user to input a name, email, and an optional phone number| Entrant |
-|| Entrant |
-|| Organizer |
+| Used to sign up for the app | Entrant|
+| Allows the user to input a name, email, and an optional phone number| Organizer |
 || Admin |
+|| UserController |
 
 ## EventEntrantsView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Displays a list of event entrants | UserController |
-| Has toggleable filters to view entrants that match specific criteria (waitlisted, selected, canceled)| EventEntrantsList |
-|| EmbeddedMapView |
-|| UserController |
+| Displays a list of event entrants | EventEntrantsList |
+| Has toggleable filters to view entrants that match specific criteria (waitlisted, selected, canceled)| EmbeddedMapView |
+|| Entrant |
+|| Event |
 
 ## EventsView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Allows a user to see events (displayed events differ based on the type of user):<br>Entrants can see the events they have scanned, Organizers can see the events they have created, and admins can browse all events| EventController |
-|| UserController |
-|| Events |
-|| Entrant |
-|| Organizer |
-|| Admin |
+| Allows a user to see events (displayed events differ based on the type of user)| Event |
+| Displays events that an Entrant has scanned the QR code for | Entrant |
+| Displays the events that an Organizer has created | Organizer |
+| Displays all events for administrators to browse | Admin |
+
 
 ## EventView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Displays event information on the screen | |
+| Displays event information on the screen | Event |
 | Allows organizers and admins to enter edit mode (on button click) | |
 
 ## EditEventView
@@ -105,39 +108,44 @@
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Allows an organizer or administrator to edit the details of an event | EventController |
+|| Event |
 
 ## CreateEventView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Allows an organizer to create an event | EventController |
-|| Organizer |
+|| Event |
 
 ## EmbeddedMapView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Displays a map showing the geolocation of the users | EventEntrantList |
-| Allows users to click on the map to enter the expanded map view | UserController |
+| Allows users to click on the map to enter the expanded map view | Event |
+|| Entrant |
 
 ## ExpandedMapView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Displays a map showing the geolocation of the users | EventEntrantList |
-|| UserController |
+|| Event |
+|| Entrant |
 
 ## AdminProfilesView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Allows an administrator to browse the profiles of users ||
+| Allows an administrator to browse the profiles of users | Entrant |
+|| Organizer |
+|| Admin |
 
 ## AdminBrowseImagesView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Allows an administrator to browse the event poster images ||
+| Allows an administrator to browse the event poster images | Event |
 
 ## UserController
 
@@ -174,9 +182,8 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Creates an entry in the database for a user | UserController |
-| Used when joining the app for the first time | Entrant |
-|| Organizer |
+| Creates an entry in the database for a user | Entrant |
+| Used when joining the app for the first time | Organizer |
 || Admin |
 
 ## WaitlistService
