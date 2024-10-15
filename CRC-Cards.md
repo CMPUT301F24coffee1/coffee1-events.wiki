@@ -82,7 +82,7 @@
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Displays a list of event entrants | EventEntrantsList |
-| Has toggleable filters to view entrants that match specific criteria (waitlisted, selected, enrolled, canceled)| EmbeddedMapView |
+| Has toggleable filters to view entrants that match specific criteria (waitlisted, selected, enrolled, cancelled)| EmbeddedMapView |
 || Entrant |
 || Event |
 
@@ -101,7 +101,7 @@
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Displays event information on the screen | Event |
-| Allows organizers and admins to enter edit mode (on button click) | |
+| Allows organizers and admins to enter edit mode (on edit button click) | |
 
 ## EditEventView
 
