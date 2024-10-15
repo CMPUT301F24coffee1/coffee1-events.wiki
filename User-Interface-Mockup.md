@@ -1,6 +1,6 @@
-Here is where we can organize our User Interface mockup and plan.
+Here is the Mockup UI for the app.
 
-(Note: Click the images to open them in a new tab and zoom in for full resolution and clearer text)
+**(Note: Click the images to open them in a new tab and zoom in for full resolution and clearer text)**
 # Create User View
 (Shown on Startup)
 
