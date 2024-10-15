@@ -45,5 +45,69 @@
 | -----------------| --------------|
 | Represents/holds a QR code of an event that users can scan| |
 
+## ProfileView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Used to display information about a user| |
+
+## ScanQRCodeView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Used to scan a QR Code| |
+
+## EditProfileView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Used to edit user profile information | |
+
+## CreateUserView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Used to sign up for the app | |
+| Allows the user to input a name, email, and an optional phone number| |
+
+## RegisteredEntrantsView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Displays a list of event entrants | |
+| Has toggleable filters to view entrants that match specific criteria (waitlisted, selected, canceled)| |
+
+## EventsView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Allows a user to see events (displayed events differ based on the type of user):<br>Entrants can see the events they have scanned, Organizers can see the events they have created, and admins can browse all events| |
+
+## EventView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Displays event information on the screen | |
+| Allows organizers and admins to enter edit mode (on button click) | |
+
+## EditEventView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Allows an organizer or administrator to edit the details of an event | |
+
+## EmbeddedMapView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Displays a map showing the geolocation of the users | |
+| Allows users to click on the map to enter the expanded map view | |
+
+## ExpandedMapView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Displays a map showing the geolocation of the users | |
+
 
 
