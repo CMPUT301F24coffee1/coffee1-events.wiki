@@ -223,6 +223,8 @@
 | -----------------| --------------|
 | Includes methods to execute Firestore queries and convert query results into LiveData for easy observation in the application.  | FacilityRepository |
 | Supports parsing Firestore documents into specific model objects, with document IDs automatically assigned when applicable. | UserRepository |
+|| EventRepository |
+|| SignupRepository |
 
 ## EventRepository
 
