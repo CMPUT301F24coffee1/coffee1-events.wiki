@@ -1,23 +1,24 @@
 Here is the Mockup UI for the app.
 
 **(Note: Click the images to open them in a new tab and zoom in for full resolution and clearer text)**
-# Create User View
-(Shown on Startup)
 
-[![Create User View](https://github.com/user-attachments/assets/6c733418-be9c-4ef4-925c-da8071d21573)](https://github.com/user-attachments/assets/6c733418-be9c-4ef4-925c-da8071d21573)
 # Scan QR View
 (Shown on Startup for Users)
 
-[![Scan QR View](https://github.com/user-attachments/assets/904bbd42-1fa0-457d-8974-a58e3634d6d6)](https://github.com/user-attachments/assets/904bbd42-1fa0-457d-8974-a58e3634d6d6)
+[![Scan QR View](https://github.com/user-attachments/assets/1987855c-7708-417d-832b-6b4aae890b56)](https://github.com/user-attachments/assets/1987855c-7708-417d-832b-6b4aae890b56)
+
 # Events View
 (Shown for Users, Organizers, and Admins)
 
-[![Events View](https://github.com/user-attachments/assets/d0cd2307-5ed8-42da-b792-2a0a64037eee)](https://github.com/user-attachments/assets/d0cd2307-5ed8-42da-b792-2a0a64037eee)
+
+[![Events View](https://github.com/user-attachments/assets/993a5893-87df-453c-886f-2053ba3775e8)](https://github.com/user-attachments/assets/993a5893-87df-453c-886f-2053ba3775e8)
+
 # Profile View
 (Shown for Users, Organizers, and Admins, upon clicking the Profile icon in the top right)
 
-[![Profile View](https://github.com/user-attachments/assets/01be5b58-9115-4feb-a501-cd4924d83c5a)](https://github.com/user-attachments/assets/01be5b58-9115-4feb-a501-cd4924d83c5a)
+[![Profile View](https://github.com/user-attachments/assets/40ef5b28-f16f-4b39-9dca-7b1ca429f6bf)](https://github.com/user-attachments/assets/40ef5b28-f16f-4b39-9dca-7b1ca429f6bf)
+
 # Admin Profiles View
 (Shown for Admins, lists all profiles)
 
-[![Admin Profiles View](https://github.com/user-attachments/assets/eb0ad1a0-afe4-4f29-844f-468e1d9f437e)](https://github.com/user-attachments/assets/eb0ad1a0-afe4-4f29-844f-468e1d9f437e)
+[![Admin Profiles View](https://github.com/user-attachments/assets/71489404-a567-4a5e-8c84-f7d1f39167d6)](https://github.com/user-attachments/assets/71489404-a567-4a5e-8c84-f7d1f39167d6)
