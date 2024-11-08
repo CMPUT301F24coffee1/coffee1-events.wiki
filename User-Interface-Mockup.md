@@ -5,7 +5,8 @@ Here is the Mockup UI for the app.
 # Scan QR View
 (Shown on Startup for Users)
 
-[![Scan QR View](https://github.com/user-attachments/assets/1987855c-7708-417d-832b-6b4aae890b56)](https://github.com/user-attachments/assets/1987855c-7708-417d-832b-6b4aae890b56)
+[![Scan QR View](https://github.com/user-attachments/assets/960b5002-7854-45bf-885f-ce0575bba178)](https://github.com/user-attachments/assets/960b5002-7854-45bf-885f-ce0575bba178)
+
 
 # Events View
 (Shown for Users, Organizers, and Admins)
