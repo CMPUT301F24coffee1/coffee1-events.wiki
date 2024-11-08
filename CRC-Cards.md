@@ -46,7 +46,7 @@
 | Can add/edit the user's name, photo, email, etc. ||
 || UserController |
 
-## EventsFragment
+## EventsView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
@@ -63,7 +63,7 @@
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Allows an organizer to edit the details of an event | EventViewModel |
-| Once event is edited it calls the EventViewModel to go back to the EventsFragment | Event |
+| Once event is edited it calls the EventViewModel to go back to the EventsView | Event |
 | Calls the DatePickerService when choosing the start, end, and registration dates | DatePickerService |
 
 ## CreateEventView
@@ -71,7 +71,7 @@
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Allows an organizer to create an event | EventViewModel |
-| Once the Event is created it calls the EventViewModel to go back to the EventsFragment | Event |
+| Once the Event is created it calls the EventViewModel to go back to the EventsView | Event |
 | Calls the DatePickerService when choosing the start, end, and registration dates | DatePickerService |
 
 ## EventInfoView
@@ -80,7 +80,7 @@
 | -----------------| --------------|
 | Allows a user to view both their created and waitlisted/joined events | Event |
 | Displays the edit event button that calls the EventViewModel which sets up the EditEventView with the given event | EventViewModel |
-| If the event is clicked off, it calls the EventViewModel to go back to the EventsFragment||
+| If the event is clicked off, it calls the EventViewModel to go back to the EventsView||
 
 ## EmbeddedMapView
 
@@ -254,4 +254,4 @@
 ## EventsListAdapter
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Splits the ui for organized events and events into two seperate pages | EventsFragment |
+| Splits the ui for organized events and events into two seperate pages | EventsView |
