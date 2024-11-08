@@ -4,7 +4,7 @@
 ## Completed Week of Oct 27 - Nov 2
 - US 02.01.01 As an organizer, I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app (Yujin-Julian) 
 - US 02.01.02 As an organizer, I want to store the hash data of the generated QR code in my database (Yujin-Julian) 
-US 02.04.01 As an organizer, I want to upload an event poster to provide visual information to entrants (Tommy, Yujin) 
+- US 02.04.01 As an organizer, I want to upload an event poster to provide visual information to entrants (Tommy, Yujin) 
 
 ## Completed Week of Nov 3 - Nov 9:
 - US 01.01.01 As an entrant, I want to join the waiting list for a specific event (Yujin-Julian) 
