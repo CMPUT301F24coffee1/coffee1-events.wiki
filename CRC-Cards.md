@@ -4,131 +4,139 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Represents an app user| |
-| Has user information such as userId, name, profile picture, isOrganizer and isAdmin flag, email, phone number, and a notification opt out| |
+| Represents an app user | |
+| Has user information such as userId, name, profile picture, isOrganizer and isAdmin flag, email, phone number, and a notification opt out | |
 
 ## Facility
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Represents a facility that is owned by a user that is an organizer||
-| Has a facility id, organizer id, name, and description||
-
-## Signup
-
-| Responsibilities | Collaborators |
-| -----------------| --------------|
-|||
+| Represents a facility that is owned by a user that is an organizer | User |
+| Has a facility id, organizer id, name, and description ||
 
 ## Event
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Represents an event| |
+| Represents an event that is created by an organizer | User |
+| Holds information about the specifics about the event such as the name, image, description, max entrants, start date, end, date, deadline to register, and whether the event requires geolocation ||
+| Also holds a unique event id (document id), organizer id, and facility id ||
+
+## Signup
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Represents the a user signing up for an event | User |
+| Takes an event and a user and makes a document disclosing the relationship | Event |
+| Also holds some specifics of the relationship like a timestamp and a flag for if the user cancels the signup ||
 
 ## ProfileView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Used to display information about a user| Entrant |
-|| Organizer |
-|| Admin |
+| Used to display information about a user| User |
+| Has an edit button that send the user to the EditProfileView ||
 
 ## EditProfileView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Used to edit user information | Entrant |
-|| Organizer |
-|| Admin |
+| Used to edit user information | User |
+| Returns to ProfileView after edit is complete ||
+| Can add/edit the user's name, photo, email, etc. ||
 || UserController |
-
-## EventEntrantsView
-
-| Responsibilities | Collaborators |
-| -----------------| --------------|
-| Displays a list of event entrants | EventEntrantsList |
-| Has toggleable filters to view entrants that match specific criteria (waitlisted, selected, enrolled, cancelled)| EmbeddedMapView |
-|| Entrant |
-|| Event |
 
 ## EventsView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Allows a user to see events (displayed events differ based on the type of user)| Event |
-| Displays events that an Entrant has scanned the QR code for | Entrant |
-| Displays the events that an Organizer has created | Organizer |
-| Displays all events for administrators to browse | Admin |
+| Allows a user to see their events (events made and events joined) | Event |
+| Displays events that an Entrant has scanned the QR code for | User |
+| Displays the events that the user has created (if they are an Organizer) | EventViewModel |
+| Displays all events for administrators to browse ||
+| All events should be clickable to call the EventViewModel and display the EventInfoView ||
+| Displays an add event button if the user is an organizer, which calls the EventViewModel to display the CreateEventView ||
 
 
 ## EditEventView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Allows an organizer or administrator to edit the details of an event | EventController |
-|| Event |
+| Allows an organizer to edit the details of an event | EventViewModel |
+| Once event is edited it calls the EventViewModel to go back to the EventsView | Event |
+| Calls the DatePickerService when choosing the start, end, and registration dates | DatePickerService |
 
 ## CreateEventView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Allows an organizer to create an event | EventController |
-|| Event |
+| Allows an organizer to create an event | EventViewModel |
+| Once the Event is created it calls the EventViewModel to go back to the EventsView | Event |
+| Calls the DatePickerService when choosing the start, end, and registration dates | DatePickerService |
 
 ## EventInfoView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-|||
+| Allows a user to view both their created and waitlisted/joined events | Event |
+| Displays the edit event button that calls the EventViewModel which sets up the EditEventView with the given event | EventViewModel |
+| If the event is clicked off, it calls the EventViewModel to go back to the EventsView||
 
 ## EmbeddedMapView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Displays a map showing the geolocation of the users | EventEntrantsList |
-| Allows users to click on the map to enter the expanded map view | Event |
-|| Entrant |
+| Displays a map showing the geolocation of the users | User |
+| Allows users to click on the map to call the MapViewModel and enter the ExpandedMapView | Event |
+|| MapViewModel |
 
 ## ExpandedMapView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Displays a map showing the geolocation of the users | EventEntrantsList |
-|| Event |
-|| Entrant |
+| Displays a map showing the geolocation of the users | User |
+| Allows user to click off the map to call the MapViewModel and enter the EmbeddedMapView | Event |
+|| MapViewModel |
 
 ## AdminProfilesView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Allows an administrator to browse the profiles of users | Entrant |
-|| Organizer |
-|| Admin |
+| Allows an administrator to browse the profiles of users | User |
+|| AdminProfileViewManager |
 
 ## AdminBrowseImagesView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Allows an administrator to browse the event poster images | Event |
+|| AdminBrowseImageViewModel |
 
 ## ScanQRCodeView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Used to scan the QR Code of an Event | QRCode |
+| Calls the QRScannerService | QRCode |
+| Calls the ScanQRCodeViewModel to go to the EventInfoView for the given event | QRScannerService |
 
 ## ProfileViewModel
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Acts as a middleman between a User and a view that uses or displays user data | EditProfileView |
-|| CreateUserView |
+| Acts as a middleman between a User and a view that uses or displays user data | ProfileView |
+|| EditProfileView |
 
-AdminProfilesViewModel
+## AdminProfilesViewModel
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
+| Acts as a middleman for showing the AdminProfilesView | AdminProfilesView |
+
+## AdminBrowseImagesViewModel
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Acts as a middleman for showing the AdminBrowseImagesView | AdminBrowseImagesView |
 
 ## EventsViewModel
 
@@ -137,57 +145,75 @@ AdminProfilesViewModel
 | Acts as a middleman between an Event and a view that uses or displays event data | QRCodeService |
 || CreateEventView |
 || EditEventView |
+|| EventInfoView |
+|| Events |
 
-## ScanQrViewModel
+## ScanQRViewModel
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
+| Deals with the interactions between the ScanQRView and the EventsViewModel | EventsViewModel |
+| ScanQRView |
+
+## MapViewModel
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Acts as the middleman for the EmbeddedMapView and the ExtendedMapView | EmbeddedMapView |
+| ExtendedMapView |
 
 ## LotteryService
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Performs the lottery-based selection process of waitlisted entrants of an event | EventEntrantsList |
+| Performs the lottery-based selection process of waitlisted entrants of an event | Signup |
 
 ## QRCodeService
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Creates a QR code for an event | QRCode |
-|| EventController |
+| Creates a QR code for an event | Event |
 
 ## CreateUserService
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Creates an entry in the database for a user | Entrant |
-| Used when joining the app for the first time | Organizer |
-|| UserController |
+| Creates an entry in the database for a user | User |
+| Used when joining the app for the first time ||
 
 ## WaitlistService
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Adds a user to the waitlist of an event | EventEntrantsList |
+| This adds a user to the waitlist of an event | User |
+|| Event |
 
 ## NotificationService
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Sends a notification to a user | Entrant |
+| Sends a notification to a user | User |
 
 ## DatePickerService
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
+| Opens the Date Pickers for the CreateEventView and the EditEventView | CreateEventView |
+|| EditEventView |
 
 ## PhotoManagerService
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
+| Includes methods to upload, compress, and delete images from the firebase storage | CreateEventView |
+| Returns a URI pointing to the location of the saved image in the firebase storage | EditEventView |
+| Used to create event posters and profile pictures | EditProfileView |
 
 ## PhotoPickerService
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
+| Used to access photos from the user's camera roll | CreateEventView |
+| Returns a URI pointing to the user's image on their camera roll that can be used to set a temporary image view while the user is finalizing their event or profile | EditEventView |
+| EditProfileView ||
 
