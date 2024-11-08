@@ -217,3 +217,39 @@
 | Returns a URI pointing to the user's image on their camera roll that can be used to set a temporary image view while the user is finalizing their event or profile | EditEventView |
 | EditProfileView ||
 
+## Common
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Includes methods to execute Firestore queries and convert query results into LiveData for easy observation in the application.  |  |
+| Supports parsing Firestore documents into specific model objects, with document IDs automatically assigned when applicable. |  |
+
+## EventRepository
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Provides access to Firestore operations.  |  |
+| Provides LiveData-based methods for observing lists of events filtered by criteria. |  |
+
+## FacilityRepository
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Manages firestore operations related to Facility data.  |  |
+| Provides LiveData-based methods for observing lists of facilities, filtered by criteria such as organizer ID or retrieving all facilities. |  |
+
+## SignupRepository
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Provides access to Firestore operations for managing ignup data.  |  |
+| Supports adding, updating, retrieving, and removing signup records, along with providing LiveData-based methods for observing lists of signups filtered by user ID. |  |
+
+## UserRepository
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Responsible for handling Firestore operations related to User data management. (adding, updating, retrieving, and removing user records) |  |
+| Manages the current user’s real-time data updates via LiveData.  |  |
+| Provides methods to retrieve lists of users as LiveData.| |
+| Includes utility functions for setting the current user and retrieving a user’s unique identifier. | |
