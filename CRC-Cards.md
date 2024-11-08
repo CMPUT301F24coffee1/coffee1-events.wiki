@@ -125,12 +125,7 @@
 | -----------------| --------------|
 | Acts as a middleman between a User and a view that uses or displays user data | ProfileView |
 || EditProfileView |
-
-## AdminProfilesViewModel
-
-| Responsibilities | Collaborators |
-| -----------------| --------------|
-| Acts as a middleman for showing the AdminProfilesView | AdminProfilesView |
+|| AdminProfilesView|
 
 ## AdminBrowseImagesViewModel
 
