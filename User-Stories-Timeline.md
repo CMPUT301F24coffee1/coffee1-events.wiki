@@ -1,3 +1,5 @@
+We met multiple times in addition to our weekly labs, where we gave updates on what we were working on and what we had planned for each week. Large chunks of functionality were implemented, but only marked as completed once related user stories were also considered finished. As we had various commitments during various weeks, the amount of work varied but everyone was committed to the project even if they were very busy during a specific week.
+
 ## Completed Week of Oct 20 - Oct 26
 - US 02.02.03 As an organizer, I want to enable or disable the geolocation requirement for my event (Yujin-Julian) 
 
