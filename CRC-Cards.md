@@ -250,3 +250,8 @@
 | Manages the current user’s real-time data updates via LiveData.  | EventsViewModel |
 | Provides methods to retrieve lists of users as LiveData.| ProfileViewModel |
 | Includes utility functions for setting the current user and retrieving a user’s unique identifier. | MainActivity |
+
+## EventsListAdapter
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Splits the ui for organized events and events into two seperate pages | EventsView |
