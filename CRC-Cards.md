@@ -5,45 +5,26 @@
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Represents an app user| |
-| Has user information such as name and profile picture| |
+| Has user information such as userId, name, profile picture, isOrganizer and isAdmin flag, email, phone number, and a notification opt out| |
 
-## Entrant
-
-| Responsibilities | Collaborators |
-| -----------------| --------------|
-| Is a user that registers for events| |
-
-
-## Organizer
+## Facility
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Is a user that creates/organizes events| |
-| Has organizer information| |
+| Represents a facility that is owned by a user that is an organizer||
+| Has a facility id, organizer id, name, and description||
 
-## Admin
+## Signup
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Is an administrative user of the app| |
+|||
 
 ## Event
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Represents an event| |
-
-## EventEntrantsList
-
-| Responsibilities | Collaborators |
-| -----------------| --------------|
-| Holds information about entrant and event registration relationships| |
-
-## QRCode
-
-| Responsibilities | Collaborators |
-| -----------------| --------------|
-| Represents/holds a QR code of an event that users can scan| |
 
 ## ProfileView
 
@@ -53,27 +34,12 @@
 || Organizer |
 || Admin |
 
-## ScanQRCodeView
-
-| Responsibilities | Collaborators |
-| -----------------| --------------|
-| Used to scan the QR Code of an Event | QRCode |
-
 ## EditProfileView
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Used to edit user information | Entrant |
 || Organizer |
-|| Admin |
-|| UserController |
-
-## CreateUserView
-
-| Responsibilities | Collaborators |
-| -----------------| --------------|
-| Used to join the app as a new user | Entrant |
-| Allows the user to input a name, email, and an optional phone number| Organizer |
 || Admin |
 || UserController |
 
@@ -96,13 +62,6 @@
 | Displays all events for administrators to browse | Admin |
 
 
-## EventView
-
-| Responsibilities | Collaborators |
-| -----------------| --------------|
-| Displays event information on the screen | Event |
-| Allows organizers and admins to enter edit mode (on edit button click) | |
-
 ## EditEventView
 
 | Responsibilities | Collaborators |
@@ -116,6 +75,12 @@
 | -----------------| --------------|
 | Allows an organizer to create an event | EventController |
 || Event |
+
+## EventInfoView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+|||
 
 ## EmbeddedMapView
 
@@ -147,20 +112,36 @@
 | -----------------| --------------|
 | Allows an administrator to browse the event poster images | Event |
 
-## UserController
+## ScanQRCodeView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Used to scan the QR Code of an Event | QRCode |
+
+## ProfileViewModel
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Acts as a middleman between a User and a view that uses or displays user data | EditProfileView |
 || CreateUserView |
 
-## EventController
+AdminProfilesViewModel
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+
+## EventsViewModel
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Acts as a middleman between an Event and a view that uses or displays event data | QRCodeService |
 || CreateEventView |
 || EditEventView |
+
+## ScanQrViewModel
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
 
 ## LotteryService
 
@@ -195,4 +176,18 @@
 | -----------------| --------------|
 | Sends a notification to a user | Entrant |
 
+## DatePickerService
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+
+## PhotoManagerService
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+
+## PhotoPickerService
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
 
