@@ -12,7 +12,7 @@
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Represents a facility that is owned by a user that is an organizer | User |
-| Has a facility id, organizer id, name, and description ||
+| Has a facility id, organizer id, name, facility photo, and description ||
 
 ## Event
 
@@ -29,13 +29,14 @@
 | Represents the a user signing up for an event | User |
 | Takes an event and a user and makes a document disclosing the relationship | Event |
 | Also holds some specifics of the relationship like a timestamp and a flag for if the user cancels the signup ||
+| Also takes the users location if the event has geolocation on ||
 
 ## Notification
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Represents the Notifications assigned to a user | User |
-| Takes a message and can take an event | Event |
+| Takes a userId, title, message, notification type, and can take an event | Event |
 | Can be general or invitation notifications ||
 
 ## ProfileView
@@ -90,7 +91,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  | ProfileViewModel |
+| Allows the user to edit their facility information | ProfileViewModel |
 || Facility |
 || User |
 
@@ -108,8 +109,8 @@
 | Allows a user to see their events (events made and events joined) | Event |
 | Displays events that an Entrant has scanned the QR code for | User |
 | Displays the events that the user has created (if they are an Organizer) | EventViewModel |
-| Displays all events for administrators to browse ||
-| All events should be clickable to call the EventViewModel and display the EventInfoView ||
+| Displays all events for administrators to browse | EventAdapter |
+| All events should be clickable to call the EventViewModel and display the EventInfoView | EventsListAdapter |
 | Displays an add event button if the user is an organizer, which calls the EventViewModel to display the CreateEventView ||
 
 
@@ -120,6 +121,7 @@
 | Allows an organizer to edit the details of an event | EventViewModel |
 | Once event is edited it calls the EventViewModel to go back to the EventsView | Event |
 | Calls the DatePickerService when choosing the start, end, and registration dates | DatePickerService |
+| Organizer cannot edit the geolocation status for an event ||
 
 ## CreateEventView
 
@@ -141,7 +143,8 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Initializes and puts markers on the map | EntrantsView |
+| Initializes and puts markers on the map so organizers can see where their entrants signed up from | EntrantsView |
+| Event must have geolocation on to view the Event Map ||
 | Can go back to the EntrantsView |  |
 
 ## ManageQRCodeView
@@ -149,7 +152,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Allows the user to view and save their events QR code | Event |
-|| EntrantsViewModel |
+| Saves QR to a collection in your google photos | EntrantsViewModel |
 
 ## NotificationMessageInputView
 
@@ -172,7 +175,7 @@
 |------------------|---------------|
 | Displays the entrants for a given event | Entrants |
 | Allows the user to filter the event based on list type (waitlist, cancelled list, all entrants) | EntrantsAdapter |
-| User can start the lottery, go to the QR Manager, Map (if geolocation is on for the event), or send a notification | EntrantsViewModel |
+| Organizer can start the lottery, go to the QR Manager, Map (if geolocation is on for the event), or send a notification to selected entrants| EntrantsViewModel |
 
 ## NotificationDialogView
 
