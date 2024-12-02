@@ -34,7 +34,9 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Represents the Notifications assigned to a user | User |
+| Takes a message and can take an event | Event |
+| Can be general or invitation notifications ||
 
 ## ProfileView
 
@@ -63,31 +65,41 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Allows the user to see there profile | User |
+| User can click edit to edit the profile | EditProfileView |
+|| UserViewModel |
 
 ## FacilityView
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Used to display information about a facility | User |
+| Can show the FacilityInfoView | FacilityInfoView |
+|| FacilitiesAdapter |
+|| ProfileViewModel |
 
 ## AddFacilityView
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Used to add a facility to the current user | User |
+|| ProfileViewModel |
+|| Facility |
 
 ## EditFacilityView
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+|  | ProfileViewModel |
+|| Facility |
+|| User |
 
 ## FacilityInfoView
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Show the info for the given facility | FacilityInfoView |
+| Gives the user access to edit their facility | EditFacilityView |
 
 ## EventsView
 
@@ -129,43 +141,45 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Initializes and puts markers on the map | EntrantsView |
+| Can go back to the EntrantsView |  |
 
 ## ManageQRCodeView
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Allows the user to view and save their events QR code | Event |
+|| EntrantsViewModel |
 
 ## NotificationMessageInputView
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Allows the organizer to create notifications | EntrantsViewModel |
+| Once the notification is created, it can be sent to users on different lists | NotificationService |
 
 ## ScannedEventView
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Displays the information for a given event | EventsViewModel |
+| If the event requires geolocation it displays a warning message and asks user for permission | Event |
+|| GetUserLocationService |
 
 ## ViewEnrantsView
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
-
-## DatePickerView
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-|  |  |
+| Displays the entrants for a given event | Entrants |
+| Allows the user to filter the event based on list type (waitlist, cancelled list, all entrants) | EntrantsAdapter |
+| User can start the lottery, go to the QR Manager, Map (if geolocation is on for the event), or send a notification | EntrantsViewModel |
 
 ## NotificationDialogView
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Takes a notification and displays it to the user in the current view | Notification |
+| Depending on the type of notification display the correct popup | Event |
 
 ## AdminBrowseImagesView
 
@@ -178,7 +192,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Admins can see the info about a chosen image | ImagesViewModel |
 
 ## ScanQRCodeView
 
@@ -222,19 +236,24 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Works as a middle man for the EntrantsView | Event |
+| Has methods to help with all the EntrantsView functionality | SignupRepository |
+|  | NotificationRepository |
+|  | EventRepository |
 
 ## NotificationDialogViewModel
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Handles business logic for the notification dialog | NotificationService |
+| Acts as a middle man for dealing with the notifications | SignupRepository |
 
 ## LotteryService
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Performs the lottery-based selection process of waitlisted entrants of an event | Signup |
+|| EntrantView |
 
 ## QRCodegeneratorService
 
@@ -247,14 +266,23 @@
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Sends a notification to a user | User |
+| Queries the current users notifications | NotificationRepository |
+| Allows for the deletion of notifications ||
 
 ## GetUserLocationService
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Asks user for location permission and gets their location if granted | EventInfoView |
+| Used for joining the waitlist in the EventInfoView and the ScannedEventView | ScannedEventView |
 
 ## FormatDateservice
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Takes a date stored as a long and converts it to a Date object | EventInfoView |
+|| ScannedEventView |
+|| NotificationDialogView |
 
 ## DatePickerService
 
@@ -306,13 +334,13 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Provides access to Firestore operations for managing notification data | NotificationViewModel |
 
 ## SignupRepository
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Provides access to Firestore operations for managing ignup data.  | EventsViewModel |
+| Provides access to Firestore operations for managing signup data.  | EventsViewModel |
 | Supports adding, updating, retrieving, and removing signup records, along with providing LiveData-based methods for observing lists of signups filtered by user ID. |  |
 
 ## UserRepository
@@ -324,43 +352,60 @@
 | Provides methods to retrieve lists of users as LiveData.| ProfileViewModel |
 | Includes utility functions for setting the current user and retrieving a user’s unique identifier. | MainActivity |
 
+## SignupFilterDTO
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represents the filter criteria for querying signups | SignupRepository |
+
+## UserSignupEntryDTO
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Set and get the user attending status | User |
+
 ## EntrantsAdapter
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Helps display the list of entrants for the the EntrantView | UserSignupEntry |
+|| EntrantView |
 
 ## EventAdapter
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Adapter for displaying the Events in the EventsViewModel | Events |
+| Supports clicking on events using the OnEventClickListener | EventsView |
 
 ## EventsListAdapter
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Splits the ui for organized events and events into two seperate pages | EventsView |
+| Interacts with the EventAdapter to display the events | Events |
+|| EventAdapter |
 
 ## ImageAdapter
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| RecyclerView adapter for displaying all images in our database | ImagesView |
 
 ## ImageListAdapter
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| Adapter that populates the actual list of images from the database | ImageView |
+| Gets event, profile, and facility images | ImageAdapter |
 
 ## FacilitiesAdapter
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| RecyclerView adapter for displaying a list facility objects | FacilitiesView |
 
 ## ProfilesAdapter
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|  |  |
+| RecyclerView adapter for displaying a list of user profiles | AdminProfilesView |
