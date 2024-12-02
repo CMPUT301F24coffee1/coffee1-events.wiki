@@ -12,7 +12,7 @@ Here is the Mockup UI for the app.
 (Shown for Users, Organizers, and Admins)
 
 
-[![Events View](https://github.com/user-attachments/assets/993a5893-87df-453c-886f-2053ba3775e8)](https://github.com/user-attachments/assets/993a5893-87df-453c-886f-2053ba3775e8)
+[![Events View](https://github.com/user-attachments/assets/8a06feda-9af9-4f48-9df3-bd9bbcc27fb7)](https://github.com/user-attachments/assets/8a06feda-9af9-4f48-9df3-bd9bbcc27fb7)
 
 # Profile View
 (Shown for Users, Organizers, and Admins, upon clicking the Profile icon in the top right)
@@ -23,3 +23,8 @@ Here is the Mockup UI for the app.
 (Shown for Admins, lists all profiles)
 
 [![Admin Profiles View](https://github.com/user-attachments/assets/71489404-a567-4a5e-8c84-f7d1f39167d6)](https://github.com/user-attachments/assets/71489404-a567-4a5e-8c84-f7d1f39167d6)
+
+# Admin Images View
+(Shown for Admins, shows all images for events, profiles, and facilities)
+
+[![Admin Images View](https://github.com/user-attachments/assets/fcf78713-371b-4ffe-8bfd-9d15932096ab)](https://github.com/user-attachments/assets/fcf78713-371b-4ffe-8bfd-9d15932096ab)
