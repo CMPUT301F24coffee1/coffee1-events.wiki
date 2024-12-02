@@ -31,5 +31,5 @@ We met multiple times in addition to our weekly labs, where we gave updates on w
 
 ## Completed Week of Nov 25 - Nov 30:
 
-## Completed Week of Dec 1 - Deadline:
+## Completed Dec 1 - Deadline:
 
