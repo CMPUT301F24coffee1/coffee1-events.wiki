@@ -30,6 +30,12 @@
 | Takes an event and a user and makes a document disclosing the relationship | Event |
 | Also holds some specifics of the relationship like a timestamp and a flag for if the user cancels the signup ||
 
+## Notification
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
 ## ProfileView
 
 | Responsibilities | Collaborators |
@@ -45,6 +51,43 @@
 | Returns to ProfileView after edit is complete ||
 | Can add/edit the user's name, photo, email, etc. ||
 || UserController |
+
+## AdminProfilesView
+
+| Responsibilities | Collaborators |
+| -----------------| --------------|
+| Allows an administrator to browse the profiles of users | User |
+|| AdminProfileViewManager |
+
+## ProfileInfoView
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
+## FacilityView
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
+## AddFacilityView
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
+## EditFacilityView
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
+## FacilityInfoView
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
 
 ## EventsView
 
@@ -82,28 +125,47 @@
 | Displays the edit event button that calls the EventViewModel which sets up the EditEventView with the given event | EventViewModel |
 | If the event is clicked off, it calls the EventViewModel to go back to the EventsView||
 
-## EmbeddedMapView
+## EventMapView
 
 | Responsibilities | Collaborators |
-| -----------------| --------------|
-| Displays a map showing the geolocation of the users | User |
-| Allows users to click on the map to call the MapViewModel and enter the ExpandedMapView | Event |
-|| MapViewModel |
+|------------------|---------------|
+|  |  |
 
-## ExpandedMapView
+## ManageQRCodeView
 
 | Responsibilities | Collaborators |
-| -----------------| --------------|
-| Displays a map showing the geolocation of the users | User |
-| Allows user to click off the map to call the MapViewModel and enter the EmbeddedMapView | Event |
-|| MapViewModel |
+|------------------|---------------|
+|  |  |
 
-## AdminProfilesView
+## NotificationMessageInputView
 
 | Responsibilities | Collaborators |
-| -----------------| --------------|
-| Allows an administrator to browse the profiles of users | User |
-|| AdminProfileViewManager |
+|------------------|---------------|
+|  |  |
+
+## ScannedEventView
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
+## ViewEnrantsView
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
+## DatePickerView
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
+## NotificationDialogView
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
 
 ## AdminBrowseImagesView
 
@@ -111,6 +173,12 @@
 | -----------------| --------------|
 | Allows an administrator to browse the event poster images | Event |
 || AdminBrowseImageViewModel |
+
+## AdminBrowseImageInfoView
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
 
 ## ScanQRCodeView
 
@@ -150,12 +218,17 @@
 | Deals with the interactions between the ScanQRView and the EventsViewModel | EventsViewModel |
 | ScanQRView |
 
-## MapViewModel
+## EntrantsViewModel
 
 | Responsibilities | Collaborators |
-| -----------------| --------------|
-| Acts as the middleman for the EmbeddedMapView and the ExtendedMapView | EmbeddedMapView |
-| ExtendedMapView |
+|------------------|---------------|
+|  |  |
+
+## NotificationDialogViewModel
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
 
 ## LotteryService
 
@@ -163,31 +236,25 @@
 | -----------------| --------------|
 | Performs the lottery-based selection process of waitlisted entrants of an event | Signup |
 
-## QRCodeService
+## QRCodegeneratorService
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Creates a QR code for an event | Event |
-
-## CreateUserService
-
-| Responsibilities | Collaborators |
-| -----------------| --------------|
-| Creates an entry in the database for a user | User |
-| Used when joining the app for the first time ||
-
-## WaitlistService
-
-| Responsibilities | Collaborators |
-| -----------------| --------------|
-| This adds a user to the waitlist of an event | User |
-|| Event |
 
 ## NotificationService
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Sends a notification to a user | User |
+
+## GetUserLocationService
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
+## FormatDateservice
 
 ## DatePickerService
 
@@ -212,7 +279,7 @@
 | Returns a URI pointing to the user's image on their camera roll that can be used to set a temporary image view while the user is finalizing their event or profile | EditEventView |
 | EditProfileView ||
 
-## Common
+## CommonRepository
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
@@ -235,6 +302,12 @@
 | Manages firestore operations related to Facility data.  | ProfileViewModel |
 | Provides LiveData-based methods for observing lists of facilities, filtered by criteria such as organizer ID or retrieving all facilities. |  |
 
+## NotificationRepository
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
 ## SignupRepository
 
 | Responsibilities | Collaborators |
@@ -251,7 +324,43 @@
 | Provides methods to retrieve lists of users as LiveData.| ProfileViewModel |
 | Includes utility functions for setting the current user and retrieving a user’s unique identifier. | MainActivity |
 
+## EntrantsAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
+## EventAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
 ## EventsListAdapter
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Splits the ui for organized events and events into two seperate pages | EventsView |
+
+## ImageAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
+## ImageListAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
+## FacilitiesAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
+
+## ProfilesAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|  |  |
