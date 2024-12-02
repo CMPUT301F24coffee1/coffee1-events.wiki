@@ -29,4 +29,7 @@ We met multiple times in addition to our weekly labs, where we gave updates on w
 - US 03.05.01 As an administrator, I want to be able to browse profiles (Ravyn)
 - US 03.07.01 As an administrator, I want to remove facilities that violate app policy (Ravyn)
 
+## Completed Week of Nov 25 - Nov 30:
+
+## Completed Week of Dec 1 - Deadline:
 
