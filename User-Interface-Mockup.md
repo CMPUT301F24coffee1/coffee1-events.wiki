@@ -27,4 +27,4 @@ Here is the Mockup UI for the app.
 # Admin Images View
 (Shown for Admins, shows all images for events, profiles, and facilities)
 
-[![Admin Images View](https://github.com/user-attachments/assets/fcf78713-371b-4ffe-8bfd-9d15932096ab)](https://github.com/user-attachments/assets/fcf78713-371b-4ffe-8bfd-9d15932096ab)
+[![Admin Images View](https://github.com/user-attachments/assets/955297b5-eba9-474f-a504-89979023b119)](https://github.com/user-attachments/assets/955297b5-eba9-474f-a504-89979023b119)
