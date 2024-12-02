@@ -51,9 +51,8 @@
 | Responsibilities | Collaborators |
 | -----------------| --------------|
 | Used to edit user information | User |
-| Returns to ProfileView after edit is complete ||
+| Returns to ProfileView after edit is complete | UserController |
 | Can add/edit the user's name, photo, email, etc. ||
-|| UserController |
 
 ## AdminProfilesView
 
@@ -350,10 +349,10 @@
 
 | Responsibilities | Collaborators |
 | -----------------| --------------|
-| Responsible for handling Firestore operations related to User data management. (adding, updating, retrieving, and removing user records) |  |
+| Responsible for handling Firestore operations related to User data management. (adding, updating, retrieving, and removing user records) | MainActivity |
 | Manages the current user’s real-time data updates via LiveData.  | EventsViewModel |
 | Provides methods to retrieve lists of users as LiveData.| ProfileViewModel |
-| Includes utility functions for setting the current user and retrieving a user’s unique identifier. | MainActivity |
+| Includes utility functions for setting the current user and retrieving a user’s unique identifier. ||
 
 ## SignupFilterDTO
 
